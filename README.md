@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey there, I'm Umme Kulsum 👋
 
-<!--
-**shaikummekulsum2712-hub/Shaikummekulsum2712-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1st year B.Tech CSE student at SRM University  
+📍 From Vijayawada, India  
+💡 I love learning new tech and building small but meaningful projects  
 
-Here are some ideas to get you started:
+## 🚀 What I'm Learning Right Now
+- C programming (college mode 😄)  
+- Python (my fav so far 🐍)  
+- Git & GitHub  
+- Basics of AI/ML  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 My Goals
+- Build real projects, not just notes  
+- Learn AI & automation step by step  
+- Create apps and tools that help others  
+- Become consistent on GitHub  
+
+## 🧩 Projects Coming Soon
+- Python automation scripts  
+- Small AI/ML experiments  
+- Mini websites  
+- A skill-sharing platform I'm planning  
+
+## 🤝 Connect With Me
+- LinkedIn:   https://www.linkedin.com/in/umme-kulsum-shaik-b6978539a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- Email: shaikummekulsum2712@gmail.com
+
+Thanks for stopping by! ⭐  
